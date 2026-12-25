@@ -4,7 +4,7 @@
 
 Build a Viking settlement on the edge of a fjord. Outfit your hero, set sail for Draugr Pass, and bring home gear to face the next challenge.
 
-[Download the Windows launcher](https://github.com/72hyz56zwk-sketch/ExpeditionFjord/releases/download/v14.1.10/Expedition-Fjord-v14.1.10-Remote-Windows-x64.zip) · [Release notes](https://github.com/72hyz56zwk-sketch/ExpeditionFjord/releases/tag/v14.1.10)
+[Download the Windows launcher](https://github.com/72hyz56zwk-sketch/ExpeditionFjord/releases/download/v14.1.15/Expedition-Fjord-v14.1.15-Remote-Windows-x64.zip) · [Release notes](https://github.com/72hyz56zwk-sketch/ExpeditionFjord/releases/tag/v14.1.15)
 
 ## Your first voyage
 
